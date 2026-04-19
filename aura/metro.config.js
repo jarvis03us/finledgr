@@ -16,4 +16,4 @@ config.resolver = {
   sourceExts: [...resolver.sourceExts, "svg"],
 };
 
-module.exports = withNativewind(config);
+module.exports = withNativewind(config, { input: "./global.css" });

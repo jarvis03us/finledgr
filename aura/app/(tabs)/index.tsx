@@ -9,6 +9,7 @@ export default function Index() {
   return (
     <SafeAreaView className="flex-1 p-5 bg-background">
       <Text className="font-bold mb-4">Index Page</Text>
+      <Text className="font-sans-bold mb-4">Index Page</Text>
       <Link
         href="/onboarding"
         className="mt-4 p-4 rounded bg-primary text-white"

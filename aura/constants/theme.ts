@@ -6,7 +6,7 @@ export const colors = {
   mutedForeground: "#8A8680",
   primary: "#0D7377",
   accent: "#E8A838",
-  border: "#E0DDD6",
+  border: "#000",
   success: "#2D8B4E",
   destructive: "#DC4545",
   subscription: "#E8A838",
@@ -38,9 +38,11 @@ export const components = {
   tabBar: {
     height: spacing[18],
     horizontalInset: spacing[5],
-    radius: spacing[8],
+    radius: spacing[5],
     iconFrame: spacing[12],
     itemPaddingVertical: spacing[2],
+    borderWidth: spacing[1],
+    borderColor: colors.border,
   },
 } as const;
 

@@ -6,16 +6,20 @@ import { useEffect } from "react";
 
 export default function RootLayout() {
   const [fontsLoaded] = useFonts({
-    "sans-regular": require("../assets/fonts/Poppins-Regular.ttf"),
-    "sans-medium": require("../assets/fonts/Poppins-Medium.ttf"),
-    "sans-semibold": require("../assets/fonts/Poppins-SemiBold.ttf"),
-    "sans-bold": require("../assets/fonts/Poppins-Bold.ttf"),
-    "sans-black": require("../assets/fonts/Poppins-Black.ttf"),
-    "sans-extrabold": require("../assets/fonts/Poppins-ExtraBold.ttf"),
-    "sans-light": require("../assets/fonts/Poppins-Light.ttf"),
-    "sans-thin": require("../assets/fonts/Poppins-Thin.ttf"),
-    "sans-extralight": require("../assets/fonts/Poppins-ExtraLight.ttf"),
-    "sans-italic": require("../assets/fonts/Poppins-Italic.ttf"),
+    "sans-regular": require("../assets/fonts/BeVietnamPro-Regular.ttf"),
+    "sans-medium": require("../assets/fonts/BeVietnamPro-Medium.ttf"),
+    "sans-semibold": require("../assets/fonts/BeVietnamPro-SemiBold.ttf"),
+    "sans-bold": require("../assets/fonts/BeVietnamPro-Bold.ttf"),
+    "sans-black": require("../assets/fonts/BeVietnamPro-Black.ttf"),
+    "sans-extrabold": require("../assets/fonts/BeVietnamPro-ExtraBold.ttf"),
+    "sans-light": require("../assets/fonts/BeVietnamPro-Light.ttf"),
+    "sans-thin": require("../assets/fonts/BeVietnamPro-Thin.ttf"),
+    "sans-extralight": require("../assets/fonts/BeVietnamPro-ExtraLight.ttf"),
+    "sans-space-grotesk-bold": require("../assets/fonts/SpaceGrotesk-Bold.ttf"),
+    "sans-space-grotesk-regular": require("../assets/fonts/SpaceGrotesk-Regular.ttf"),
+    "sans-space-grotesk-medium": require("../assets/fonts/SpaceGrotesk-Medium.ttf"),
+    "sans-space-grotesk-light": require("../assets/fonts/SpaceGrotesk-Light.ttf"),
+    "sans-space-grotesk-semibold": require("../assets/fonts/SpaceGrotesk-SemiBold.ttf"),
   });
 
   useEffect(() => {

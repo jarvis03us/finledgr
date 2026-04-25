@@ -5,13 +5,13 @@
 @import "nativewind/theme";
 
 @theme {
-  --color-background: #faf8f4;
+  --color-background: ##fdf6e3;
   --color-foreground: #1a1a2e;
   --color-card: #ffffff;
   --color-muted: #f0ede6;
   --color-muted-foreground: #8a8680;
   --color-primary: #0d7377;
-  --color-accent: #e8a838;
+  --color-accent: #ff6b5b;
   --color-border: #e0ddd6;
   --color-success: #2d8b4e;
   --color-destructive: #dc4545;
@@ -43,6 +43,13 @@
   --font-sans-semibold: sans-semibold;
   --font-sans-bold: sans-bold;
   --font-sans-extrabold: sans-extrabold;
+  --font-sans-space-grotesk-bold: sans-space-grotesk-bold;
+  --font-sans-space-grotesk-regular: sans-space-grotesk-regular;
+  --font-sans-space-grotesk-medium: sans-space-grotesk-medium;
+  --font-sans-space-grotesk-light: sans-space-grotesk-light;
+  --font-sans-space-grotesk-semibold: sans-space-grotesk-semibold;
+
+  --shadow-1: 6px 6px 0 var(--color-black);
 }
 
 @layer components {
@@ -59,7 +66,7 @@
   }
 
   .tabs-glyph {
-    @apply size-8;
+    @apply size-9;
   }
 
   .home-header {

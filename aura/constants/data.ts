@@ -7,3 +7,7 @@ export const tabs = [
   { name: "vocabulary", title: "Vocabulary", icon: BookA },
   { name: "profile", title: "Profile", icon: User },
 ];
+
+export const HOME_USER = [{ name: "Phát" }];
+
+export const QUOTES = [{ quote: "Break a leg!", translate: "Chúc may mắn!" }];

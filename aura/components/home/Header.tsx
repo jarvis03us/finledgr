@@ -1,34 +1,27 @@
 import { HOME_USER } from "@/constants/data";
-import { Globe } from "lucide-react-native";
-import { Text, View } from "react-native";
+import { Bell } from "lucide-react-native";
+import { Pressable, Text, View } from "react-native";
 
 import React from "react";
 
 const Header = () => {
   return (
-    <View className="bg-black pt-6 pb-6 px-4">
-      <View className="home-user flex-row items-center gap-4 mb-4">
-        <View
-          className=" bg-accent rounded-2xl w-12 h-12
-           items-center justify-center"
-        >
-          <Globe size={26} color="#fff" />
-        </View>
-        <Text className="font-extrabold text-2xl text-white">GoGlobal</Text>
-      </View>
+    <View className=" px-4 flex-row items-center justify-between min-w-0 shrink-0">
       <View>
-        <Text className="text-gray-300 uppercase font-sans-space-grotesk-semibold text-md p-1">
-          Chào buổi sáng
-        </Text>
-        <Text className="text-white text-3xl font-sans-space-grotesk-bold mb-1 p-1">
-          Xin chào,{" "}
+        <Text className="text-gray-500 uppercase font-sans-space-grotesk-semibold text-md p-1">
+          Chào buổi sáng,{" "}
           <Text className="font-sans-space-grotesk-bold text-accent">
             {HOME_USER[0].name}!
           </Text>
         </Text>
-        <Text className="text-gray-300 font-sans-space-grotesk-light text-md p-1">
+        <Text className="text-black font-sans-space-grotesk-bold text-2xl p-1">
           Hôm nay bạn sẽ học gì?
         </Text>
+      </View>
+      <View>
+        <Pressable className="p-3 bg-primary rounded-2xl border-2 shadow-1 border-black">
+          <Bell size={24} color="#fff" />
+        </Pressable>
       </View>
     </View>
   );

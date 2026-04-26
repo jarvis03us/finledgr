@@ -10,4 +10,10 @@ export const tabs = [
 
 export const HOME_USER = [{ name: "Phát" }];
 
-export const QUOTES = [{ quote: "Break a leg!", translate: "Chúc may mắn!" }];
+export const QUOTES = [
+  {
+    text_en: "The secret of getting ahead is getting started.",
+    text_vi: "Bí quyết để tiến lên phía trước là bắt đầu.",
+    attribution: "Mark Twain",
+  },
+];

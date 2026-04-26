@@ -10,7 +10,8 @@ export default function Index() {
   return (
     <SafeAreaView className="bg-background flex-1">
       <Header />
-      <View className="p-4">
+
+      <View className="gap-4 px-4 mt-1">
         <DailyQuote />
       </View>
     </SafeAreaView>
